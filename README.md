@@ -33,3 +33,4 @@ Requieren intervención manual:
 - La demo de Kitti usa ViT-S y 20 épocas en CPU; los resultados oficiales están en el informe.
 - En `dinov2_parte2_kitti_segmentacion.ipynb` quedan comentadas las líneas `#NOMBRES_MODELOS = ['dinov2_vits14']` y `#for tipo in ['cuatro']:`. Se usaron para preparar la demo en vivo (solo ViT-S con 4 capas, más rápido en CPU). La configuración activa (ViT-S y ViT-B, última capa y 4 capas, 60 épocas) es la que produce la Tabla III del informe.
 - El código se escribió con apoyo de IA (permitido por el enunciado, A.4); el detalle está en el anexo del informe.
+- La celda de robustez con 3 semillas de dinov2_parte3_experimentos.ipynb no conserva su salida; los resultados (73,6 ± 0,5, 88,3 ± 1,4 y 90,0 ± 3,0) se reportan en la Sección VI-C del informe.
